@@ -4,8 +4,10 @@ app=Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template("index.html")
+    name = "Misbah"
+    city = "Islampur"
+    return render_template("index.html",name=name,city=city)
 
 
-if __name__=="___main___":
+if __name__=="__main__":
     app.run(debug=True)
